@@ -1,1 +1,0 @@
-Hyperledger Fabric 1.4 configuration!

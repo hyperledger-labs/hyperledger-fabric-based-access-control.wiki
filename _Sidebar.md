@@ -5,6 +5,7 @@
 
 **Documentation**
 * [Documentation](https://github.com/hyperledger-labs/hyperledger-fabric-based-access-control/wiki/Documentation)
+* [Architecture](https://github.com/hyperledger-labs/hyperledger-fabric-based-access-control/wiki/Architecture)
 * Prerequisites
 * IBM Blockchain Platform
 * Hyperledger Fabric configuration

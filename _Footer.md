@@ -1,1 +1,1 @@
-![System architecture](https://drive.google.com/file/d/1QZbNW3Hgp0zbyZZNmlJuX8SAeBDpdwAV/view?usp=sharing)
+System Architecture.

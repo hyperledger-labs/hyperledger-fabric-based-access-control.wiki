@@ -9,3 +9,7 @@
 * Prerequisites
 * IBM Blockchain Platform
 * Hyperledger Fabric configuration
+
+**Chaincode**
+
+* [Invoke](https://github.com/hyperledger-labs/hyperledger-fabric-based-access-control/wiki/invoke)

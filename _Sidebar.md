@@ -13,3 +13,4 @@
 **Chaincode**
 
 * [Invoke](https://github.com/hyperledger-labs/hyperledger-fabric-based-access-control/wiki/invoke)
+* [Query](https://github.com/hyperledger-labs/hyperledger-fabric-based-access-control/wiki/query)

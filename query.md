@@ -1,0 +1,2 @@
+By default query file query all the records store on the ledger includes all the attributes and policies using 'queryAll' transaction. You can query specific attribute or specific policy by calling respective transactions defined in the chainCode.
+    node query.js

@@ -6,7 +6,7 @@
 **Documentation**
 * [Installation](https://github.com/hyperledger-labs/hyperledger-fabric-based-access-control/wiki/Installation) 
 * [Documentation](https://github.com/hyperledger-labs/hyperledger-fabric-based-access-control/wiki/Documentation)
-* [Architecture](https://github.com/hyperledger-labs/hyperledger-fabric-based-access-control/wiki/Architecture)
+* [System Architecture](https://github.com/hyperledger-labs/hyperledger-fabric-based-access-control/wiki/Architecture)
 
 
 

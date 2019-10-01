@@ -24,8 +24,8 @@ Although this project solves a real-world problem, it will also be research-focu
 
 ### Team
 
-Sara Rouhani, PhD student, University of Saskatchewan: 
-sar146@mail.usask.ca
+Sara Rouhani, PhD Candidate, University of Saskatchewan: 
+sara.rouhani@usask.ca
 
 Rafael Belchior, Teaching Assistant at Instituto Superior Técnico, Universidade de Lisboa: rafael.belchior@tecnico.ulisboa.pt
 

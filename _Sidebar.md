@@ -8,6 +8,7 @@
 * [System Architecture](https://github.com/hyperledger-labs/hyperledger-fabric-based-access-control/wiki/Architecture)
 * [Documentation](https://github.com/hyperledger-labs/hyperledger-fabric-based-access-control/wiki/Documentation)
 * [Chaincode](https://github.com/hyperledger-labs/hyperledger-fabric-based-access-control/wiki/ChainCode)
+* [Performance Analysis](https://github.com/hyperledger-labs/hyperledger-fabric-based-access-control/wiki/HyperledgerCaliper)
 
 
 

@@ -1,1 +1,1 @@
-System Architecture and flow!
+![](https://github.com/hyperledger-labs/hyperledger-fabric-based-access-control/blob/master/images/architecture3.png)System Architecture and flow!
